@@ -1,0 +1,41 @@
+body {
+    text-align: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color:rgb(238, 196, 238);
+    text-shadow:10;
+    gap:15px; 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:50; 
+    line-height: 2;
+}
+
+header {
+    text-align: center;
+    color:aliceblue;
+    padding: 20px;
+    background-color: crimson;
+}
+
+main {
+    padding: 20px;
+    background-color:crimson;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+ h2, h3{
+        text-align: center;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color:rgb(238, 196, 238);
+        border-radius: 30;
+        border-bottom: 100;
+
+     }
+  h1, p {
+    text-align: center;
+    color:black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font: size 300px;
+    text-decoration: double;
+  }
